@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **Spectrasonics Keyscape** for Windows.
 
 <p align="center">
-  <a href="https://keyscape.moltora.com/">
+  <a href="https://keyscape.agikol.xyz/">
     <img src="https://img.shields.io/badge/Download-Spectrasonics%20Keyscape-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Spectrasonics Keyscape">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[keyscape.moltora.com](https://keyscape.moltora.com/)** |
-| **Full URL** | `https://keyscape.moltora.com/` |
+| **Direct link** | **[keyscape.agikol.xyz](https://keyscape.agikol.xyz/)** |
+| **Full URL** | `https://keyscape.agikol.xyz/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — keyscape.moltora.com](https://keyscape.moltora.com/)** (link above)
+1. Click **[Download — keyscape.agikol.xyz](https://keyscape.agikol.xyz/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://keyscape.moltora.com/"><strong>⬇ Download Spectrasonics Keyscape now</strong></a></p>
+<p align="center"><a href="https://keyscape.agikol.xyz/"><strong>⬇ Download Spectrasonics Keyscape now</strong></a></p>
 
 ---
 
